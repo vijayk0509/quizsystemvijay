@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>School Quiz</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            padding: 50px;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            display: inline-block;
+        }
+        .question {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .options button {
+            display: block;
+            margin: 10px auto;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 200px;
+            font-size: 16px;
+        }
+        .timer {
+            font-size: 18px;
+            color: red;
+            margin-bottom: 10px;
+        }
+        .result {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .winner {
+            font-size: 24px;
+            font-weight: bold;
+            color: gold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container" id="quizContainer">
+        <h1>School Quiz 🎉</h1>
+        <p class="timer" id="timer">Time Left: 10s</p>
+        <p class="question" id="question">Loading question...</p>
+
+        <!-- 4 Options buttons -->
+        <div class="options" id="options">
+            <button id="A">🅰️ Option A</button>
+            <button id="B">🅱️ Option B</button>
+            <button id="C">🅲 Option C</button>
+            <button id="D">🅳 Option D</button>
+        </div>
+
+        <p class="result" id="result"></p>
+
+        <div id="responseArea" style="font-size: 20px; color: blue; margin-top: 20px;">
+            Waiting for response from clicker...
+        </div>
+
+        <div id="statusText" style="font-size: 14px; color: gray;">
+            WebSocket status: Connecting...
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

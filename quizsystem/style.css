@@ -1,0 +1,122 @@
+body {
+  font-family: 'Baloo 2', cursive, Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #84fab0, #8fd3f4);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  width: 90%;
+  max-width: 400px;
+  margin: 80px auto;
+}
+
+h1, h2 {
+  color: #007acc;
+}
+
+input {
+  padding: 10px;
+  width: 80%;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 50px;
+  margin: 5px 0;
+  width: 80%;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #ff7f50;
+  transform: scale(1.05);
+}
+
+#timer {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #ff4b5c;
+}
+
+#result {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.response-box {
+  font-size: 20px;
+  color: #1e90ff;
+  margin-top: 20px;
+  background: #e6f7ff;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.status-text {
+  font-size: 14px;
+  color: gray;
+  margin-top: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+
+.fade-in {
+  animation: fadeIn 0.8s ease-in forwards;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+#result-container h2 {
+  color: #ff9800;
+  margin-bottom: 20px;
+}
+
+#winner-list p {
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+.winner-gold {
+  color: #FFD700;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.winner-silver {
+  color: #C0C0C0;
+  font-size: 22px;
+}
+
+.winner-bronze {
+  color: #cd7f32;
+  font-size: 20px;
+}
+
+#leaderboard {
+  margin-top: 15px;
+  text-align: center;
+}
+
+#winner-list {
+  margin-top: 10px;
+}

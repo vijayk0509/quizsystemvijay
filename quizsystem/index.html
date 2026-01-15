@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive School Quiz 🎓✨</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Welcome Page -->
+  <div id="welcome-container" class="card fade-in">
+    <h1>🎉 Welcome to the School Quiz 🎉</h1>
+    <label for="student-name">📝 Enter Your Name:</label><br>
+    <input type="text" id="student-name" placeholder="Type your name here..."><br><br>
+    <button onclick="startQuiz()">🚀 Start Quiz</button>
+  </div>
+
+  <!-- Quiz Page -->
+  <div class="quiz-container card hidden fade-in" id="quizContainer">
+    <h2 id="student-display"></h2>
+    <div id="timer">⏳ Time Left: 10s</div>
+    <div id="question"></div>
+
+    <button id="A"></button><br>
+    <button id="B"></button><br>
+    <button id="C"></button><br>
+    <button id="D"></button><br>
+
+    <div id="result"></div>
+
+    <div id="responseArea" class="response-box">
+      Waiting for response from clicker...
+    </div>
+
+    <div id="statusText" class="status-text">
+      WebSocket status: Connecting...
+    </div>
+  </div>
+
+  <!-- Result Page -->
+  <div id="result-container" class="hidden card fade-in">
+    <h2>🏆 Quiz Completed! 🏆</h2>
+    <div id="leaderboard"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
